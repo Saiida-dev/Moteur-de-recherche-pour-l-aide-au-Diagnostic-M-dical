@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Influenza (Flu)",
+    "symptoms": "high fever, chills, dry cough, muscle aches, severe fatigue, headache",
+    "description": "Influenza is a common viral infection that attacks the lungs, nose, and throat. It is caused by influenza viruses.",
+    "treatment": "Rest, hydration, antivirals (prescription), fever reducers (acetaminophen/ibuprofen)."
+  },
+  {
+    "id": 2,
+    "name": "Common Cold",
+    "symptoms": "runny nose, nasal congestion, sneezing, sore throat, mild cough",
+    "description": "The common cold is a mild viral infection of the upper respiratory tract (nose and throat).",
+    "treatment": "Rest, hydration, decongestants, home remedies (honey, tea)."
+  },
+  {
+    "id": 3,
+    "name": "COVID-19",
+    "symptoms": "fever, dry cough, loss of taste or smell, shortness of breath, fatigue",
+    "description": "COVID-19 is an infectious disease caused by the SARS-CoV-2 virus. It can range from mild effects to severe respiratory illness.",
+    "treatment": "Isolation, rest, symptom monitoring, vaccination."
+  },
+  {
+    "id": 4,
+    "name": "Gastroenteritis (Stomach Flu)",
+    "symptoms": "nausea, vomiting, diarrhea, abdominal pain, mild fever",
+    "description": "Gastroenteritis is an inflammation of the lining of the stomach and small intestine, often viral or bacterial.",
+    "treatment": "Oral rehydration, digestive rest, anti-diarrheals if necessary."
+  },
+  {
+    "id": 5,
+    "name": "Migraine",
+    "symptoms": "intense throbbing headache, nausea, sensitivity to light and sound, visual aura",
+    "description": "A migraine is a recurring type of headache, often on one side of the head, accompanied by neurological symptoms.",
+    "treatment": "Pain relievers, triptans, rest in a dark room, stress management."
+  },
+  {
+    "id": 6,
+    "name": "Type 2 Diabetes",
+    "symptoms": "excessive thirst, frequent urination, constant hunger, fatigue, blurred vision",
+    "description": "Type 2 diabetes is a chronic condition that affects how the body processes blood sugar (glucose).",
+    "treatment": "Balanced diet, exercise, oral antidiabetics (metformin), insulin."
+  },
+  {
+    "id": 7,
+    "name": "Hypertension (High Blood Pressure)",
+    "symptoms": "often asymptomatic, possible morning headaches, nosebleeds, dizziness",
+    "description": "Hypertension is abnormally high pressure of the blood against the artery walls, a major cardiovascular risk factor.",
+    "treatment": "Lifestyle changes (low salt, exercise), antihypertensive medication."
+  },
+  {
+    "id": 8,
+    "name": "Asthma",
+    "symptoms": "shortness of breath, wheezing, chest tightness, coughing (especially at night/morning)",
+    "description": "Asthma is a chronic condition that inflames and narrows the airways, making breathing difficult.",
+    "treatment": "Bronchodilators (inhalers), inhaled corticosteroids, avoiding triggers."
+  },
+  {
+    "id": 9,
+    "name": "Tonsillitis (Strep Throat)",
+    "symptoms": "severe sore throat, difficulty swallowing, fever, red and swollen tonsils",
+    "description": "Tonsillitis is an inflammation of the tonsils, which can be viral or bacterial (Strep).",
+    "treatment": "Antibiotics (if bacterial), pain relievers, rest."
+  },
+  {
+    "id": 10,
+    "name": "Acute Bronchitis",
+    "symptoms": "cough with mucus (phlegm), fatigue, shortness of breath, mild fever",
+    "description": "Acute bronchitis is inflammation of the bronchial tubes, often following a cold or flu.",
+    "treatment": "Rest, hydration, cough suppressants, avoiding smoke."
+  },
+  {
+    "id": 11,
+    "name": "Chickenpox",
+    "symptoms": "itchy rash, red spots/blisters, fever, fatigue",
+    "description": "Chickenpox is a highly contagious viral infection causing a characteristic itchy skin rash.",
+    "treatment": "Skin care (lotions), antihistamines for itching, acetaminophen (NO aspirin)."
+  },
+  {
+    "id": 12,
+    "name": "Measles",
+    "symptoms": "high fever, cough, runny nose, red eyes, rash starting on the face",
+    "description": "Measles is a serious viral infection for young children, but is preventable by vaccination.",
+    "treatment": "Symptomatic relief, Vitamin A, monitoring for complications."
+  },
+  {
+    "id": 13,
+    "name": "Otitis Media (Ear Infection)",
+    "symptoms": "ear pain, fever, irritability, temporary hearing loss",
+    "description": "Otitis media is an infection of the middle ear, very common in children.",
+    "treatment": "Pain relievers, waiting (often resolves alone), antibiotics if bacterial."
+  },
+  {
+    "id": 14,
+    "name": "Conjunctivitis (Pink Eye)",
+    "symptoms": "red eyes, itching, tearing, discharge (pus or clear)",
+    "description": "Conjunctivitis is inflammation or infection of the transparent membrane (conjunctiva) that lines the eyelid and covers the white part of the eyeball.",
+    "treatment": "Eye drops (antibiotic or antihistamine), cool compresses, hand hygiene."
+  },
+  {
+    "id": 15,
+    "name": "Appendicitis",
+    "symptoms": "sudden pain on the lower right side of abdomen, nausea, vomiting, fever",
+    "description": "Appendicitis is an inflammation of the appendix, a pouch projecting from the colon. It is a medical emergency.",
+    "treatment": "Appendectomy (surgery), antibiotics."
+  },
+  {
+    "id": 16,
+    "name": "Urinary Tract Infection (UTI)",
+    "symptoms": "strong urge to urinate, burning sensation when urinating, cloudy urine",
+    "description": "A UTI is an infection in any part of the urinary system, mostly the bladder (cystitis).",
+    "treatment": "Antibiotics, plenty of water."
+  },
+  {
+    "id": 17,
+    "name": "Malaria",
+    "symptoms": "cyclic fever, chills, sweats, headache, nausea, muscle pain",
+    "description": "Malaria is a life-threatening disease caused by parasites transmitted to people through the bites of infected female Anopheles mosquitoes.",
+    "treatment": "Antimalarials (artemisinin, chloroquine), hospitalization."
+  },
+  {
+    "id": 18,
+    "name": "Iron Deficiency Anemia",
+    "symptoms": "extreme fatigue, weakness, pale skin, chest pain, cold hands and feet",
+    "description": "Iron deficiency anemia is a condition in which blood lacks adequate healthy red blood cells due to insufficient iron.",
+    "treatment": "Iron supplements, iron-rich diet, treating underlying blood loss."
+  },
+  {
+    "id": 19,
+    "name": "Depression",
+    "symptoms": "persistent sadness, loss of interest, sleep disturbances, fatigue, appetite changes",
+    "description": "Depression is a mood disorder that causes a persistent feeling of sadness and loss of interest.",
+    "treatment": "Psychotherapy, antidepressants, lifestyle changes."
+  },
+  {
+    "id": 20,
+    "name": "Osteoarthritis",
+    "symptoms": "joint pain, stiffness, loss of flexibility, grating sensation",
+    "description": "Osteoarthritis is the most common form of arthritis, occurring when the protective cartilage that cushions the ends of the bones wears down over time.",
+    "treatment": "Exercise, weight loss, pain relievers, physical therapy."
+  }
+]
